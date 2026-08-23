@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projects — Rounak Raj</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#07070A; --pink:#F2A6C4; --pink-deep:#E85D8A; --gold:#F2C79B;
+    --fog:#B7AFC2; --line:rgba(255,255,255,0.09);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; min-height:100dvh;
+    background:
+      radial-gradient(ellipse at 20% 0%, rgba(232,93,138,0.10), transparent 55%),
+      radial-gradient(ellipse at 90% 100%, rgba(242,199,155,0.08), transparent 55%),
+      var(--ink);
+    color:#F5F1EF; font-family:'Inter',sans-serif;
+    display:flex; flex-direction:column;
+  }
+  a{ color:inherit; text-decoration:none; }
+  h1,h2{ font-family:'Fraunces',serif; margin:0; }
+  header.nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:30px 6vw 0;
+  }
+  .nav-mark{ font-family:'Fraunces',serif; font-weight:600; font-size:1.05rem; display:flex; align-items:center; gap:9px; }
+  .nav-mark .dot{ width:8px;height:8px;border-radius:50%; background:linear-gradient(135deg,var(--pink),var(--gold)); box-shadow:0 0 12px var(--pink-deep); }
+  nav.links{ display:flex; gap:22px; }
+  nav.links a{ font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--fog); letter-spacing:0.05em; transition:color .2s; }
+  nav.links a:hover{ color:var(--pink); }
+
+  main{
+    flex:1; display:flex; flex-direction:column; justify-content:center;
+    max-width:760px; margin:0 auto; padding:60px 6vw;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.18em;
+    text-transform:uppercase; color:var(--pink); margin-bottom:20px; display:block;
+  }
+  h1{ font-size:clamp(2.2rem,5vw,3.4rem); line-height:1.05; }
+  p.lead{ margin-top:22px; color:var(--fog); font-size:1.05rem; max-width:58ch; }
+  .back{
+    margin-top:40px; display:inline-flex; align-items:center; gap:8px;
+    font-family:'IBM Plex Mono',monospace; font-size:0.8rem;
+    padding:13px 22px; border:1px solid var(--line); border-radius:100px;
+    transition: all .25s;
+  }
+  .back:hover{ border-color:var(--pink); background:rgba(255,255,255,0.04); }
+</style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-mark"><span class="dot"></span> Rounak Raj</div>
+    <nav class="links">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <span class="eyebrow">Projects</span>
+    <h1>Projects page coming soon.</h1>
+    <p class="lead">The full Projects page — with all case studies, tech stacks, and live links — is coming soon. In the meantime, check them out directly on GitHub.</p>
+    <a class="back" href="https://github.com/RounakSinghRajput" target="_blank" rel="noopener">View GitHub →</a>
+  </main>
+</body>
+</html>
